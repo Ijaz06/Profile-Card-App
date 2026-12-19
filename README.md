@@ -1,6 +1,7 @@
+
 # Profile Card App
 
-A simple and responsive Flutter profile card application developed as part of the Virtual Works App Development Internship Task.
+A responsive Flutter profile card application developed as part of the Virtual Works App Development Internship Task.
 
 ## Features
 
@@ -8,21 +9,22 @@ A simple and responsive Flutter profile card application developed as part of th
 - Shows technical skills using skill chips.
 - Email button opens the device's default email application.
 - LinkedIn button opens the LinkedIn profile in a browser.
-- Uses a centralized theme for consistent colours and text styling.
+- Uses consistent colours and styling.
 - Supports portrait and landscape layouts.
+- Adapts to different screen sizes.
 
 ## Tech Stack
 
 - **Framework:** Flutter
 - **Language:** Dart
 - **Development Tool:** Visual Studio Code
-- **Packages:** `url_launcher`
+- **Package:** url_launcher
 
 ## Getting Started
 
 ### Prerequisites
 
-- Flutter SDK installed
+- Flutter SDK
 - Dart SDK
 - Android Studio or Visual Studio Code
 - Android emulator or physical Android device
@@ -55,16 +57,14 @@ A simple and responsive Flutter profile card application developed as part of th
 
 ## Screenshots
 
-Add screenshots of the application running on an emulator or physical device.
-
 ### Portrait Mode
 
-![Profile Card App - Portrait](screenshots/portrait.png)
+![Profile-Card-App - Portrait](screenshots/portrait.png)
 
 ### Landscape Mode
 
-![Profile Card App - Landscape](screenshots/landscape.png)
+![Profile-Card-App - Landscape](screenshots/landscape.png)
 
 ## Internship Task
 
-Developed for the **Virtual Works App Development Internship**.
+Developed for the **Virtual Works App Development Internship** at Virtual Works.
